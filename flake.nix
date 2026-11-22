@@ -28,6 +28,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    twintail = {
+      url = "github:Yuna404/TwintailFlake";
+    };
+
     minegrub-theme.url = "github:Lxtharia/minegrub-theme";
 
     nix-flatpak = {
@@ -57,6 +61,7 @@
       home-manager,
       lazyvim,
       aagl,
+      twintail,
       minegrub-theme,
       nix-vscode-extensions,
       nix-index-database,

@@ -269,6 +269,9 @@
     };
   };
 
+  # Enable nixos-enter
+  system.tools.nixos-enter.enable = true;
+
   # Turn off firmware updates
   # services.fwupd.enable = false;
 

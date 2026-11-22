@@ -1,11 +1,11 @@
 { stdenvNoCC, fetchurl }:
 let
   pname = "yet-another-monochrome-icon-set";
-  version = "ba9ce22"; # v1.6.1
+  version = "2dcb9fc"; # v1.6.4
 
   src = fetchurl {
     url = "https://bitbucket.org/dirn-typo/yet-another-monochrome-icon-set/get/${version}.tar.gz";
-    sha256 = "sha256-YmXVHRG6acR72QvqYWOdmUjZOfdao6UZv3/QyJalCVk=";
+    sha256 = "sha256-arWf/doWfXUoyQYvf2I8OR2Iy8ICZKVCrhxB4pwr3qA=";
   };
 in
 stdenvNoCC.mkDerivation {

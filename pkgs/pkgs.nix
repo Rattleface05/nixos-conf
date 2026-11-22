@@ -59,6 +59,7 @@
       text = builtins.readFile "${pkgs.nix-search-tv.src}/nixpkgs.sh";
     })
     imgbrd-grabber
+    inputs.twintail.packages.${pkgs.stdenv.hostPlatform.system}.default
     audacity
     microcode-amd
     (pkgs.bottles.override { removeWarningPopup = true; })
