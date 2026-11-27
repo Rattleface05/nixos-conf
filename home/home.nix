@@ -7,7 +7,9 @@
 }:
 
 {
-  imports = [ inputs.lazyvim.homeManagerModules.default ];
+  imports = [
+    inputs.lazyvim.homeManagerModules.default
+  ];
 
   home = {
     stateVersion = "26.05";

@@ -19,9 +19,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # stylix = {
-    #   url = "github:danth:stylix";
-    # };
+    stylix = {
+      url = "github:danth/stylix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     lazyvim = {
       url = "github:pfassina/lazyvim-nix";
@@ -62,6 +63,7 @@
       nix-flatpak,
       nur,
       home-manager,
+      stylix,
       lazyvim,
       aagl,
       twintail,
@@ -150,6 +152,9 @@
 
             };
           }
+
+          # Stylix
+          stylix.nixosModules.stylix
 
           #Nix-index database
           nix-index-database.nixosModules.default

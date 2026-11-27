@@ -4,8 +4,9 @@
 
 {
   inputs,
-  config,
+  lib,
   pkgs,
+  config,
   ...
 }:
 {
@@ -21,6 +22,9 @@
 
     # Kernel configuration
     ./kernel/kernel.nix
+
+    # Stylix
+    ./stylix
   ];
 
   # DONT Use the systemd-boot EFI boot loader.
