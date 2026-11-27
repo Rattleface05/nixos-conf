@@ -148,7 +148,7 @@
               useUserPackages = true;
               extraSpecialArgs = { inherit inputs; };
               backupFileExtension = "-backup";
-              users.dumi = import ./home/home.nix;
+              users.dumi = import ./home;
 
             };
           }

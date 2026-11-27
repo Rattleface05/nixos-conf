@@ -15,13 +15,13 @@
     /etc/nixos/hardware-import.nix
 
     # Packages
-    ./pkgs/pkgs.nix
+    ./pkgs
 
     # Nix LD options
     ./nix-ld.nix
 
     # Kernel configuration
-    ./kernel/kernel.nix
+    ./kernel
 
     # Stylix
     ./stylix
