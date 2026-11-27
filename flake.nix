@@ -19,6 +19,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    # stylix = {
+    #   url = "github:danth:stylix";
+    # };
+
     lazyvim = {
       url = "github:pfassina/lazyvim-nix";
     };
@@ -53,7 +57,6 @@
 
   outputs =
     {
-      self,
       nixpkgs,
       nix-cachyos-kernel,
       nix-flatpak,
