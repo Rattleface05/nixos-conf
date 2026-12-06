@@ -43,6 +43,15 @@
       url = "github:gmodena/nix-flatpak/?ref=latest";
     };
 
+    hyprland = {
+      url = "github:hyprwm/Hyprland";
+    };
+
+    hyprland-plugins = {
+      url = "github:hyprwm/hyprland-plugins";
+      inputs.hyprland.follows = "hyprland";
+    };
+
     nix-index-database = {
       url = "github:nix-community/nix-index-database";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -61,6 +70,8 @@
       nixpkgs,
       nix-cachyos-kernel,
       nix-flatpak,
+      hyprland,
+      hyprland-plugins,
       nur,
       home-manager,
       stylix,
@@ -106,6 +117,21 @@
             nix.settings.extra-substituters = [ "https://cache.lantian.pub/lantian" ];
             nix.settings.extra-trusted-public-keys = [ "lantian:WVGO7vsRMSEN+h7Lp7kv6SAmrkEXgUGbbXm7jMDjBuQ=" ];
 
+          }
+
+          # Hyprland Cachix
+          {
+            nix.settings = {
+              substituters = [ "https://hyprland.cachix.org" ];
+              trusted-substituters = [ "https://hyprland.cachix.org" ];
+              trusted-public-keys = [ "hyprland.cachix.org-1:a7pgxzMz7+chwVL3/pzj6jIBMioiJM7ypFP8PwtkuGc=" ];
+              # Required so non-root users are allowed to use the above substituter/keys.
+              # Use @wheel for all sudo users, or list your username explicitly.
+              trusted-users = [
+                "root"
+                "@wheel"
+              ];
+            };
           }
 
           # Anime Team config
