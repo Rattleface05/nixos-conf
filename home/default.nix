@@ -221,7 +221,7 @@
         rust-lang.rust-analyzer
         tomoki1207.pdf
         jnoortheen.nix-ide
-        vscode-extensions.vscodevim.vim
+        vscodevim.vim
       ])
       ++ (with pkgs.nix-vscode-extensions.vscode-marketplace; [
         dtoplak.vscode-glsllint
