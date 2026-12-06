@@ -195,6 +195,7 @@
   programs.steam.extraCompatPackages = with pkgs; [
     proton-ge-bin
   ];
+  programs.steam.extraPackages = [pkgs.hidapi];
   programs.steam.remotePlay.openFirewall = true;
   programs.steam.dedicatedServer.openFirewall = true;
 
