@@ -156,10 +156,10 @@
 
     ];
 
-    # treesitterParsers = with pkgs.vimPlugins.nvim-treesitter-parsers; [
-    #   lua
-    #   nix
-    # ];
+    treesitterParsers = with pkgs.vimPlugins.nvim-treesitter-parsers; [
+      lua
+      nix
+    ];
   };
 
   # TLDR tealdeer implementation
