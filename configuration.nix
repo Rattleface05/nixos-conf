@@ -119,10 +119,10 @@
     wayland.enable = true;
   };
   services.displayManager = {
-    autoLogin = {
-      enable = true;
-      user = "dumi";
-    };
+    # autoLogin = {
+    #   enable = true;
+    #   user = "dumi";
+    # };
 
   };
   services.desktopManager.plasma6.enable = true;
@@ -195,7 +195,7 @@
   programs.steam.extraCompatPackages = with pkgs; [
     proton-ge-bin
   ];
-  programs.steam.extraPackages = [pkgs.hidapi];
+  programs.steam.extraPackages = [ pkgs.hidapi ];
   programs.steam.remotePlay.openFirewall = true;
   programs.steam.dedicatedServer.openFirewall = true;
 
@@ -233,6 +233,11 @@
     enable = true;
   };
 
+  # Hyprland
+  programs.hyprland = {
+    enable = true;
+  };
+
   # Droidcam
   programs.droidcam.enable = true;
 
@@ -246,27 +251,29 @@
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
 
-  # Flakes
-  nix.settings.experimental-features = [
-    "nix-command"
-    "flakes"
-  ];
+  nix = {
+    # Flakes
+    settings.experimental-features = [
+      "nix-command"
+      "flakes"
+    ];
 
-  # Optimize store
-  nix.settings.auto-optimise-store = true;
+    # Optimize store
+    settings.auto-optimise-store = true;
 
-  # Automatic Garbace Collection
-  nix.gc = {
-    automatic = true;
-    dates = "weekly";
-    options = "--delete-older-than 30d";
+    # Automatic Garbace Collection
+    gc = {
+      automatic = true;
+      dates = "weekly";
+      options = "--delete-older-than 30d";
+    };
+
+    # Max 2 jobs
+    # settings.max-jobs = 2;
+
+    # Nix LSP stuff
+    nixPath = [ "nixpkgs=${inputs.nixpkgs}" ];
   };
-
-  # Max 2 jobs
-  # nix.settings.max-jobs = 2;
-
-  # Nix LSP stuff
-  # nix.nixPath = [ "nixpkgs=${inputs.nixpkgs}" ];
 
   nixpkgs.config = {
     problems.handlers = {

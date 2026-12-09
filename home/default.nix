@@ -1,6 +1,6 @@
 {
   osConfig,
-  config,
+  lib,
   pkgs,
   inputs,
   ...
@@ -10,7 +10,11 @@
   imports = [
     inputs.lazyvim.homeManagerModules.default
 
+<<<<<<< HEAD
     ./bash
+=======
+    ./hyprland
+>>>>>>> hypr
   ];
 
   home = {
