@@ -102,6 +102,7 @@
         opts = {
           formatters_by_ft = {
             nix = [ "nixfmt" ];
+            lua = [ "stylua" ];
           };
 
           default_format_opts = {
@@ -133,6 +134,9 @@
     extraPackages = with pkgs; [
       nixd
       nixfmt
+
+      # Lua
+      stylua
 
       # Python
       pyright
