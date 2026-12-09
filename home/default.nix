@@ -9,6 +9,8 @@
 {
   imports = [
     inputs.lazyvim.homeManagerModules.default
+
+    ./hyprland
   ];
 
   home = {
