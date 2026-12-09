@@ -113,6 +113,9 @@
     tmux
     wine
 
+    # Hypr
+    hyprlauncher
+
     # Nix User Repository pkgs
     # nur.repos.lonerOrz.fluxer
 
