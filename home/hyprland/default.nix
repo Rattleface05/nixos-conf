@@ -13,8 +13,11 @@
     xwayland.enable = true;
 
     configType = "lua";
-    extraConfig = builtins.readFile ./hyprland.lua;
+    extraConfig = builtins.readFile ./hypr/hyprland.lua;
   };
 
-  programs.waybar.enable = true;
+  # Noctalia shell
+  programs.noctalia = {
+    enable = true;
+  };
 }
