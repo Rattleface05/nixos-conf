@@ -35,6 +35,7 @@
     ripgrep
     lua-language-server
     nodejs
+    jq
     tree
     fzf
     bash-completion

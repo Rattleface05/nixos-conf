@@ -13,7 +13,7 @@
 }:
 
 let
-  version = "21.1";
+  version = "21.2";
 
   # for very nice desktop integration
   mimeFile = pkgs.writeText "source2viewer.xml" ''
@@ -35,12 +35,12 @@ let
     owner = "ValveResourceFormat";
     repo = "ValveResourceFormat";
     rev = version;
-    sha256 = "sha256-GgDRWrZKqAaWL145r6sAqPA31B8KmqW9XlxG75vzESM=";
+    sha256 = "sha256-EBvrqNHgfqw3umMkoVwSqoBt4Vr6spf/Z4h01nCOUbY=";
   };
 
   exeSrc = fetchurl {
     url = "https://github.com/ValveResourceFormat/ValveResourceFormat/releases/download/${version}/Source2Viewer.exe";
-    sha256 = "sha256-3/RtNahd4y4tn6VAKEZNFGFWkzxk/rzllypxPbSwERc=";
+    sha256 = "sha256-mzT/6CFUGZW7lxPuphWVfBZOx19z1BcvZAZM6K6Zn4c=";
   };
 in
 stdenv.mkDerivation {

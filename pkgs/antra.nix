@@ -9,11 +9,11 @@
 
 let
   pname = "Antra";
-  version = "1.1.7";
+  version = "2.0.0";
 
   src = fetchurl {
     url = "https://github.com/anandprtp/Antra/releases/download/v${version}/Antra-Linux.AppImage";
-    hash = "sha256-P1XJhD5NIC8JDQTC3dvwsfqk6oJ0BJyqNN8pTh0RnSk=";
+    hash = "sha256-0Mgro92rmaFdOZ4sq58q8/SGUxPUAwIYDlpVoFnqSro=";
   };
 
   appimageContents = appimageTools.extract { inherit pname version src; };

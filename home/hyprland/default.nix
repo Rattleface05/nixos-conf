@@ -16,6 +16,14 @@
     extraConfig = builtins.readFile ./hypr/hyprland.lua;
   };
 
+  # Not rlly a gtk thing, just making icons work
+  gtk = {
+    enable = true;
+    iconTheme = {
+      name = "YAMIS";
+    };
+  };
+
   # Noctalia shell
   programs.noctalia = {
     enable = true;

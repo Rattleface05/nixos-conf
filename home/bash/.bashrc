@@ -113,6 +113,10 @@ function fix-flac-data() {
   done
 }
 
+function nix-get-sha256(){
+  nix store prefetch-file --json --hash-type sha256 "$1" | jq -r .hash
+}
+
 function mount.gentoo() {
   sudo mount /dev/sdb4 /mnt/gentoo/ -o subvol=/@
   sudo mount /dev/sdb4 /mnt/gentoo/home -o subvol=/@home
