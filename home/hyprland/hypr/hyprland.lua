@@ -42,8 +42,9 @@ local ipc = "noctalia msg "
 -- Or execute your favorite apps at launch like this:
 --
 hl.on("hyprland.start", function()
-	hl.exec_cmd(terminal)
 	hl.exec_cmd("noctalia")
+	hl.exec_cmd("gsr-ui")
+	hl.exec_cmd(terminal)
 end)
 
 -------------------------------
@@ -86,8 +87,8 @@ hl.config({
 		border_size = 0,
 
 		-- col = {
-		-- 	active_border = { colors = { "rgba(33ccffee)", "rgba(00ff99ee)" }, angle = 45 },
-		-- 	inactive_border = "rgba(595959aa)",
+		-- active_border = { colors = { "rgba(33ccffee)", "rgba(00ff99ee)" }, angle = 45 },
+		-- inactive_border = "rgba(595959aa)",
 		-- },
 
 		-- Set to true to enable resizing windows by clicking and dragging on borders and gaps
@@ -100,7 +101,7 @@ hl.config({
 	},
 
 	decoration = {
-		rounding = 10,
+		rounding = 6,
 		rounding_power = 2,
 
 		-- Change transparency of focused and unfocused windows
@@ -249,6 +250,9 @@ hl.config({
 		kb_options = "",
 		kb_rules = "",
 
+		repeat_rate = 35,
+		repeat_delay = 500,
+
 		follow_mouse = 1,
 
 		sensitivity = -0.1, -- -1.0 - 1.0, 0 means no modification.
@@ -285,7 +289,7 @@ hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd(browser .. " --private-window
 local closeWindowBind = hl.bind(mainMod .. " + C", hl.dsp.window.close())
 closeWindowBind:set_enabled(true)
 hl.bind(
-	mainMod .. " + M",
+	mainMod .. " + CTRL + SHIFT + M",
 	hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'")
 )
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
@@ -390,6 +394,11 @@ hl.window_rule({
 	size = "monitor_w*0.5625 monitor_h*0.85",
 })
 
+hl.window_rule({
+	name = "discord_on_3",
+	match = { class = "^(discord)$" },
+	workspace = "3",
+})
 -- Layer rules also return a handle.
 -- local overlayLayerRule = hl.layer_rule({
 --     name  = "no-anim-overlay",

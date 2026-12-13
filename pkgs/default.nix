@@ -107,6 +107,8 @@
     speedtest-rs
     wtf
     wtfis
+    bc
+    ffmpeg
     onlyoffice-desktopeditors
     gpu-screen-recorder-ui
     lact
