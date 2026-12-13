@@ -44,6 +44,17 @@ local ipc = "noctalia msg "
 hl.on("hyprland.start", function()
 	hl.exec_cmd("noctalia")
 	hl.exec_cmd("gsr-ui")
+	hl.exec_cmd("qbittorrent")
+
+	hl.exec_cmd("discord", {
+		workspace = "3 silent",
+	})
+	hl.exec_cmd("steam", {
+		workspace = "4 silent",
+	})
+	hl.exec_cmd("firefox", {
+		workspace = "2 silent",
+	})
 	hl.exec_cmd(terminal)
 end)
 
@@ -55,6 +66,8 @@ end)
 
 hl.env("XCURSOR_SIZE", "24")
 hl.env("HYPRCURSOR_SIZE", "24")
+-- hl.env("XCURSOR_THEME", "BreezeLight")
+-- hl.env("HYPRCURSOR_THEME", "BreezeLight")
 
 -----------------------
 ----- PERMISSIONS -----
@@ -398,6 +411,12 @@ hl.window_rule({
 	name = "discord_on_3",
 	match = { class = "^(discord)$" },
 	workspace = "3",
+})
+
+hl.window_rule({
+	name = "steam_on_4",
+	match = { class = "^(steam)$" },
+	workspace = "4",
 })
 -- Layer rules also return a handle.
 -- local overlayLayerRule = hl.layer_rule({

@@ -101,10 +101,10 @@
   services.xserver.videoDrivers = [ "amdgpu" ];
 
   # Enable flatpak + use nix-flatpak to declare what flatpaks to install
-  services.flatpak = {
-    enable = true;
-    packages = [ ];
-  };
+  # services.flatpak = {
+  #   enable = true;
+  #   packages = [ ];
+  # };
 
   # Enable the KDE Plasma Desktop Environment.
   # services.displayManager.plasma-login-manager.enable = true;
@@ -130,6 +130,12 @@
     plasma-browser-integration
     konsole
   ];
+  qt = {
+    # QT stuff for Hyprland
+    enable = true;
+    platformTheme = "kde";
+    style = "breeze";
+  };
 
   # Configure keymap in X11
   services.xserver.xkb = {
