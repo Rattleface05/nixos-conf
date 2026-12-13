@@ -40,7 +40,7 @@ local ipc = "noctalia msg "
 
 -- Autostart necessary processes (like notifications daemons, status bars, etc.)
 -- Or execute your favorite apps at launch like this:
---
+
 hl.on("hyprland.start", function()
 	hl.exec_cmd("noctalia")
 	hl.exec_cmd("gsr-ui")
@@ -55,7 +55,7 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("firefox", {
 		workspace = "2 silent",
 	})
-	hl.exec_cmd(terminal)
+	hl.exec_cmd(terminal .. "")
 end)
 
 -------------------------------
@@ -368,6 +368,8 @@ hl.bind("XF86AudioPause", hl.dsp.exec_cmd("playerctl play-pause"), { locked = tr
 hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
 hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"), { locked = true })
 
+-- Global Keybinds
+hl.bind("KP_Multiply", hl.dsp.global("discord:discord-toggle-mute"))
 --------------------------------
 ---- WINDOWS AND WORKSPACES ----
 --------------------------------
@@ -410,13 +412,13 @@ hl.window_rule({
 hl.window_rule({
 	name = "discord_on_3",
 	match = { class = "^(discord)$" },
-	workspace = "3",
+	workspace = "3 silent",
 })
 
 hl.window_rule({
 	name = "steam_on_4",
 	match = { class = "^(steam)$" },
-	workspace = "4",
+	workspace = "4 silent",
 })
 -- Layer rules also return a handle.
 -- local overlayLayerRule = hl.layer_rule({
