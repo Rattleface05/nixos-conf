@@ -1,4 +1,4 @@
-{ lib, ... }:
+{ pkgs, lib, ... }:
 {
 
   # Hyprland
@@ -19,8 +19,21 @@
   # Not rlly a gtk thing, just making icons work
   gtk = {
     enable = true;
+    colorScheme = "dark";
+
+    theme = {
+      name = "Adwaita-dark";
+      package = pkgs.gnome-themes-extra;
+    };
+
     iconTheme = {
       name = "YAMIS";
+    };
+    gtk3.extraConfig = {
+      gtk-application-prefer-dark-theme = true;
+    };
+    gtk4.extraConfig = {
+      gtk-application-prefer-dark-theme = true;
     };
   };
 

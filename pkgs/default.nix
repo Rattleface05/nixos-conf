@@ -110,6 +110,7 @@
     onlyoffice-desktopeditors
     gpu-screen-recorder-ui
     lact
+    playerctl
     zellij
     tmux
     wine
