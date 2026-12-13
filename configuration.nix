@@ -119,10 +119,10 @@
     wayland.enable = true;
   };
   services.displayManager = {
-    # autoLogin = {
-    #   enable = true;
-    #   user = "dumi";
-    # };
+    autoLogin = {
+      enable = true;
+      user = "dumi";
+    };
 
   };
   services.desktopManager.plasma6.enable = true;
