@@ -42,6 +42,8 @@ local ipc = "noctalia msg "
 -- Or execute your favorite apps at launch like this:
 
 hl.on("hyprland.start", function()
+	-- hyprctl seterror "rgba(ff0000ff)" "Something went wrong!"
+	-- TODO: make a script that checks for needed executables and displays an error with what isn't installed
 	hl.exec_cmd("noctalia")
 	hl.exec_cmd("gsr-ui")
 	hl.exec_cmd("qbittorrent")
