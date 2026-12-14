@@ -117,14 +117,20 @@
   services.displayManager.sddm = {
     enable = true;
     wayland.enable = true;
-  };
-  services.displayManager = {
-    autoLogin = {
-      enable = true;
-      user = "dumi";
+    settings = {
+      Autologin = {
+        Session = "hyprland.desktop";
+        User = "dumi";
+      };
     };
-
   };
+  # services.displayManager = {
+  #   autoLogin = {
+  #     enable = true;
+  #     user = "dumi";
+  #   };
+
+  # };
   services.desktopManager.plasma6.enable = true;
   environment.plasma6.excludePackages = with pkgs.kdePackages; [
     plasma-browser-integration
@@ -243,6 +249,7 @@
   programs.hyprland = {
     enable = true;
   };
+  xdg.icons.fallbackCursorThemes = [ "Breeze_Light" ];
 
   # Droidcam
   programs.droidcam.enable = true;

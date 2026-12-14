@@ -66,8 +66,8 @@ end)
 
 hl.env("XCURSOR_SIZE", "24")
 hl.env("HYPRCURSOR_SIZE", "24")
--- hl.env("XCURSOR_THEME", "BreezeLight")
--- hl.env("HYPRCURSOR_THEME", "BreezeLight")
+hl.env("XCURSOR_THEME", "Breeze_Light")
+hl.env("HYPRCURSOR_THEME", "Breeze_Light")
 
 -----------------------
 ----- PERMISSIONS -----
@@ -349,6 +349,21 @@ end
 hl.bind(mainMod .. " + CTRL + right", hl.dsp.focus({ workspace = "e+1" }))
 hl.bind(mainMod .. " + CTRL + left", hl.dsp.focus({ workspace = "e-1" }))
 
+-- Move window throught workspaces (1-9)
+local function moveWindowWorkspace(direction)
+	local ws = hl.get_active_workspace()
+	if not ws then
+		return
+	end
+	local next = (ws.id + direction - 1) % 9 + 1
+	hl.dispatch(hl.dsp.window.move({ workspace = next }))
+end
+hl.bind(mainMod .. " + SHIFT + CTRL + left", function()
+	moveWindowWorkspace(-1)
+end)
+hl.bind(mainMod .. " + SHIFT + CTRL + right", function()
+	moveWindowWorkspace(1)
+end)
 -- Move/resize windows with mainMod + LMB/RMB and dragging
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(), { mouse = true })
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
