@@ -5,9 +5,9 @@
   wayland.windowManager.hyprland = {
     enable = true;
     # set the flake package
-    package = pkgs.hyprland;
+    package = null;
     # make sure to also set the portal package, so that they are in sync
-    portalPackage = pkgs.xdg-desktop-portal-hyprland;
+    portalPackage = null;
 
     plugins = [ ];
     xwayland.enable = true;

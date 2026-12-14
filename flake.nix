@@ -24,6 +24,8 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    hyprland.url = "github:hyprwm/Hyprland/v0.57.2-b";
+
     lazyvim = {
       url = "github:pfassina/lazyvim-nix";
     };
@@ -64,6 +66,7 @@
       nur,
       home-manager,
       stylix,
+      hyprland,
       lazyvim,
       aagl,
       twintail,

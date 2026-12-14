@@ -435,6 +435,12 @@ hl.window_rule({
 	match = { class = "^(steam)$" },
 	workspace = "4 silent",
 })
+
+hl.window_rule({
+	name = "anime-team-launchers-float",
+	float = true,
+	match = { class = "moe[.]launcher[.].*" },
+})
 -- Layer rules also return a handle.
 -- local overlayLayerRule = hl.layer_rule({
 --     name  = "no-anim-overlay",

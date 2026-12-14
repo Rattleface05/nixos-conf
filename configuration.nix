@@ -203,14 +203,16 @@
   };
 
   # Install steam.
-  programs.steam.enable = true;
-  programs.steam.extraCompatPackages = with pkgs; [
-    proton-ge-bin
-  ];
-  programs.steam.extraPackages = [ pkgs.hidapi ];
-  programs.steam.remotePlay.openFirewall = true;
-  programs.steam.dedicatedServer.openFirewall = true;
-
+  programs.steam = {
+    enable = true;
+    extraCompatPackages = with pkgs; [
+      proton-ge-bin
+    ];
+    extest.enable = true;
+    extraPackages = [ pkgs.hidapi ];
+    remotePlay.openFirewall = true;
+    dedicatedServer.openFirewall = true;
+  };
   # Gamemode
   programs.gamemode.enable = true;
 
@@ -248,6 +250,9 @@
   # Hyprland
   programs.hyprland = {
     enable = true;
+    package = inputs.hyprland.packages.${pkgs.stdenv.hostPlatform.system}.hyprland;
+    portalPackage =
+      inputs.hyprland.packages.${pkgs.stdenv.hostPlatform.system}.xdg-desktop-portal-hyprland;
   };
   xdg.icons.fallbackCursorThemes = [ "Breeze_Light" ];
 
