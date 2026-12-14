@@ -257,8 +257,8 @@ hl.layer_rule({
 
 hl.config({
 	input = {
-		kb_layout = "us",
-		kb_variant = "",
+		kb_layout = "ro",
+		kb_variant = "sun_type6",
 		kb_model = "",
 		kb_options = "",
 		kb_rules = "",
