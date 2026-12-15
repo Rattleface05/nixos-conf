@@ -1,4 +1,9 @@
-{ pkgs, lib, ... }:
+{
+  inputs,
+  pkgs,
+  lib,
+  ...
+}:
 {
 
   # Hyprland
@@ -38,6 +43,7 @@
   };
 
   # Noctalia shell
+  imports = [ inputs.noctalia.homeModules.default ];
   programs.noctalia = {
     enable = true;
   };

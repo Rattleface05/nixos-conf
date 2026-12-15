@@ -41,23 +41,48 @@ local ipc = "noctalia msg "
 -- Autostart necessary processes (like notifications daemons, status bars, etc.)
 -- Or execute your favorite apps at launch like this:
 
-hl.on("hyprland.start", function()
-	-- hyprctl seterror "rgba(ff0000ff)" "Something went wrong!"
-	-- TODO: make a script that checks for needed executables and displays an error with what isn't installed
-	hl.exec_cmd("noctalia")
-	hl.exec_cmd("gsr-ui")
-	hl.exec_cmd("qbittorrent")
+local function whichPackagesNotInstalled(programs)
+	local uninstalled = {}
+	for _, program in ipairs(programs) do
+		local command = io.popen("command -v " .. program)
+		local result = command:read("*a")
+		command:close()
+		local installed = not (not result or string.len(result) == 0)
 
-	hl.exec_cmd("discord", {
-		workspace = "3 silent",
-	})
-	hl.exec_cmd("steam", {
-		workspace = "4 silent",
-	})
-	hl.exec_cmd("firefox", {
-		workspace = "2 silent",
-	})
-	hl.exec_cmd(terminal .. "")
+		if not installed then
+			table.insert(uninstalled, program)
+		end
+	end
+
+	return uninstalled
+end
+local neededPackages = { "noctalia", "gsr-ui", "qbittorrent", "steam", "discord", "dolphin", "firefox", "ghostty" }
+
+local uninstalled = whichPackagesNotInstalled(neededPackages)
+
+hl.on("hyprland.start", function()
+	if next(uninstalled) == nil then
+		hl.exec_cmd("noctalia")
+		hl.exec_cmd("gsr-ui")
+		hl.exec_cmd("qbittorrent")
+
+		hl.exec_cmd("discord", {
+			workspace = "3 silent",
+		})
+		hl.exec_cmd("steam", {
+			workspace = "4 silent",
+		})
+		hl.exec_cmd("firefox", {
+			workspace = "2 silent",
+		})
+		hl.exec_cmd(terminal .. "")
+	else
+		local errorMessage =
+			"WARNING! You did not read this config file properly before plopping it into your dotfiles. Congratulations on your lazyness!\nA bunch of keybinds WILL NOT work! \nThe porgrams you need to install are these: "
+		errorMessage = errorMessage .. table.concat(uninstalled, ", ") .. ".\n"
+		errorMessage = errorMessage .. "You can exit with CTRL + SHIFT + WIN + M."
+		hl.exec_cmd([[hyprctl seterror "rgba(ff0000ff)" "]] .. errorMessage .. [["]])
+	end
 end)
 
 -------------------------------
@@ -322,7 +347,7 @@ hl.bind(mainMod .. " + S", hl.dsp.exec_cmd(ipc .. "panel-toggle control-center")
 hl.bind(mainMod .. " + comma", hl.dsp.exec_cmd(ipc .. "settings-toggle"))
 hl.bind("ALT + Tab", hl.dsp.exec_cmd(ipc .. "window-switcher hold"))
 hl.bind("ALT + SHIFT + Tab", hl.dsp.exec_cmd(ipc .. "window-switcher hold reverse"))
-
+hl.bind(mainMod .. " + M", hl.dsp.exec_cmd(ipc .. "panel-toggle session"))
 -- Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + left", hl.dsp.focus({ direction = "left" }))
 hl.bind(mainMod .. " + right", hl.dsp.focus({ direction = "right" }))
