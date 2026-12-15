@@ -245,8 +245,8 @@ hl.config({
 
 hl.config({
 	misc = {
-		force_default_wallpaper = -1, -- Set to 0 or 1 to disable the anime mascot wallpapers
-		disable_hyprland_logo = false, -- If true disables the random hyprland logo / anime girl background. :(
+		force_default_wallpaper = 1, -- Set to 0 or 1 to disable the anime mascot wallpapers
+		disable_hyprland_logo = true, -- If true disables the random hyprland logo / anime girl background. :(
 	},
 })
 
@@ -268,15 +268,15 @@ hl.layer_rule({
 	no_anim = true,
 })
 
-hl.layer_rule({
-	name = "noctalia-blur",
-	match = {
-		namespace = "^noctalia-(bar-.+|notification|dock|panel|attached-panel|osd|window-switcher)$",
-	},
-	ignore_alpha = 0.5,
-	blur = true,
-	blur_popups = true,
-})
+-- hl.layer_rule({
+-- 	name = "noctalia-blur",
+-- 	match = {
+-- 		namespace = "^noctalia-(bar-.+|notification|dock|panel|attached-panel|osd|window-switcher)$",
+-- 	},
+-- 	ignore_alpha = 0.5,
+-- 	blur = true,
+-- 	blur_popups = true,
+-- })
 
 ---------------
 ---- INPUT ----
