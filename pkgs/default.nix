@@ -23,6 +23,8 @@
     kdePackages.kate
     kdePackages.sddm-kcm
     kdePackages.filelight
+    kdePackages.dolphin
+    kdePackages.okular
     plasma-panel-colorizer
 
     gcc
@@ -119,6 +121,7 @@
 
     # Hypr
     hyprlauncher
+    ddcutil
 
     # Nix User Repository pkgs
     # nur.repos.lonerOrz.fluxer

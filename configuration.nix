@@ -161,7 +161,10 @@
   # LACT
   services.lact.enable = true;
   hardware.amdgpu.overdrive.enable = true;
-
+  hardware.i2c = {
+    enable = true;
+    group = "i2c";
+  };
   # QBitTorrent
   #services.qbittorrent = {
   #  enable = true;
@@ -193,6 +196,7 @@
     extraGroups = [
       "networkmanager"
       "wheel"
+      "i2c"
     ];
   };
 
