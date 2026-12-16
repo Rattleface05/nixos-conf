@@ -16,9 +16,9 @@
 -- See https://wiki.hypr.land/configuring/core/monitors/
 hl.monitor({
 	output = "",
-	mode = "preferred",
+	mode = "1920x1080@75",
 	position = "auto",
-	scale = "auto",
+	scale = "1.0",
 })
 
 ---------------------
