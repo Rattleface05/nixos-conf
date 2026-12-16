@@ -136,8 +136,8 @@
     plasma-browser-integration
     konsole
   ];
+  # QT stuff for Hyprland
   qt = {
-    # QT stuff for Hyprland
     enable = true;
     platformTheme = "kde";
     style = "breeze";
@@ -219,6 +219,8 @@
   };
   # Gamemode
   programs.gamemode.enable = true;
+  # Xwayland
+  programs.xwayland.enable = true;
 
   # GPU Screen Recoder
   programs.gpu-screen-recorder.ui.enable = true;
@@ -233,7 +235,6 @@
 
   # Virt Manager
   programs.virt-manager.enable = true;
-
   # Enable Libvirtd
   virtualisation.libvirtd.enable = true;
 
@@ -268,6 +269,18 @@
     enable = true;
     plugins = [ ];
     enableVirtualCamera = true;
+  };
+
+  # Font bullshit
+  fonts = {
+    packages = with pkgs; [
+      nerd-fonts.jetbrains-mono
+      noto-fonts-lgc-plus
+    ];
+    fontDir = {
+      enable = true;
+    };
+
   };
 
   # Allow unfree packages

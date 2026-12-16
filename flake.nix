@@ -27,11 +27,11 @@
     # Hyprland pinning version
     hyprland = {
       url = "github:hyprwm/Hyprland/v0.57.2";
-      inputs.nixpkgs.follows = "nixpkgs";
+      # inputs.nixpkgs.follows = "nixpkgs";
     };
     noctalia = {
       url = "github:noctalia-dev/noctalia/v5.8.0";
-      inputs.nixpkgs.follows = "nixpkgs";
+      # inputs.nixpkgs.follows = "nixpkgs";
     };
 
     lazyvim = {
