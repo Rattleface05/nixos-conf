@@ -393,7 +393,7 @@ hl.bind(mainMod .. " + SHIFT + CTRL + right", function()
 end)
 -- Move/resize windows with mainMod + LMB/RMB and dragging
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(), { mouse = true })
-hl.bind(mainMod .. " SHIFT + mouse:272", hl.dsp.window.resize(), { mouse = true }) --for laptop
+hl.bind(mainMod .. " + SHIFT + mouse:272", hl.dsp.window.resize(), { mouse = true }) --for laptop
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
 
 -- Laptop multimedia keys for volume and LCD brightness

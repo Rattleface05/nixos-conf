@@ -60,10 +60,10 @@
 
     nix-vscode-extensions.url = "github:nix-community/nix-vscode-extensions";
 
-    nur = {
-      url = "github:nix-community/NUR";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    # nur = {
+    #   url = "github:nix-community/NUR";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
   };
 
   outputs =
@@ -140,7 +140,7 @@
           }
 
           # Nix User Repo enabling
-          nur.modules.nixos.default
+          # nur.modules.nixos.default
 
           # Home Manager
           home-manager.nixosModules.default

@@ -25,7 +25,17 @@
     kdePackages.filelight
     kdePackages.dolphin
     kdePackages.okular
-    plasma-panel-colorizer
+    kdePackages.kalk
+    kdePackages.kcalc
+    kdePackages.ark
+    kdePackages.elisa
+    kdePackages.drkonqi
+    kdePackages.gwenview
+    kdePackages.spectacle
+    kdePackages.kolourpaint
+    kdePackages.plasma-systemmonitor
+    noto-fonts
+    #plasma-panel-colorizer
 
     gcc
     ventoy-full-qt

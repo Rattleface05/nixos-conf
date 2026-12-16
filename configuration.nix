@@ -131,11 +131,14 @@
   #   };
 
   # };
-  services.desktopManager.plasma6.enable = true;
+  services.desktopManager.plasma6.enable = false;
   environment.plasma6.excludePackages = with pkgs.kdePackages; [
     plasma-browser-integration
     konsole
   ];
+  # Stuff now needed now that KDE is died
+  services.power-profiles-daemon.enable = true;
+  services.upower.enable = true;
   # QT stuff for Hyprland
   qt = {
     enable = true;
