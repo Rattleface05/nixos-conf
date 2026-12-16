@@ -64,7 +64,9 @@ hl.on("hyprland.start", function()
 	if next(uninstalled) == nil then
 		hl.exec_cmd("noctalia")
 		hl.exec_cmd("gsr-ui")
-		hl.exec_cmd("qbittorrent")
+		hl.exec_cmd("qbittorrent", {
+			workspace = "9 silent",
+		})
 
 		hl.exec_cmd("discord", {
 			workspace = "3 silent",

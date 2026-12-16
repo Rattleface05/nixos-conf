@@ -4,10 +4,10 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
-    kwin-effects-better-blur-dx = {
-      url = "github:xarblu/kwin-effects-better-blur-dx";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    # kwin-effects-better-blur-dx = {
+    #   url = "github:xarblu/kwin-effects-better-blur-dx";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
 
     nix-cachyos-kernel = {
       url = "github:xddxdd/nix-cachyos-kernel/release";
@@ -71,7 +71,7 @@
       nixpkgs,
       nix-cachyos-kernel,
       nix-flatpak,
-      nur,
+      #nur,
       home-manager,
       stylix,
       hyprland,

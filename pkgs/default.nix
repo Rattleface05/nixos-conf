@@ -43,7 +43,7 @@
     fastfetch
     cowsay
     fortune
-    inputs.kwin-effects-better-blur-dx.packages.${pkgs.stdenv.hostPlatform.system}.default
+    # inputs.kwin-effects-better-blur-dx.packages.${pkgs.stdenv.hostPlatform.system}.default
     ripgrep
     lua-language-server
     nodejs
