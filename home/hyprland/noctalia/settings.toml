@@ -115,12 +115,24 @@ widget_order = [ "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@FALLBACK
 polkit_agent = true
 telemetry_enabled = true
 
+    [shell.screenshot]
+    annotate = true
+
 [theme]
 builtin = "Noctalia"
 community_palette = "ADW"
 mode = "dark"
 source = "builtin"
 wallpaper_scheme = "m3-content"
+
+[wallpaper.default]
+path = "/home/dumi/Pictures/Wallpapers/gentoo-abducted-1680x1050.png"
+
+[wallpaper.last]
+path = "/home/dumi/Pictures/Wallpapers/gentoo-abducted-1680x1050.png"
+
+[wallpaper.monitors.HDMI-A-1]
+path = "/home/dumi/Pictures/Wallpapers/gentoo-abducted-1680x1050.png"
 
 [widget.brightness]
 enabled = false
