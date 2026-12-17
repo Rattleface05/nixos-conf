@@ -106,9 +106,10 @@
   #   packages = [ ];
   # };
 
-  # Disnable the KDE Plasma Desktop Environment. Allegedly...
-  services.displayManager.plasma-login-manager = {
+  # Enable the KDE Plasma Desktop Environment. Allegedely
+  services.displayManager.sddm = {
     enable = true;
+    wayland.enable = true;
     settings = {
       Autologin = {
         Session = "hyprland.desktop";
@@ -119,16 +120,21 @@
       };
     };
   };
+  # services.displayManager = {
+  #   autoLogin = {
+  #     enable = true;
+  #     user = "dumi";
+  #   };
+
+  # };
   # services.desktopManager.plasma6.enable = false;
   # environment.plasma6.excludePackages = with pkgs.kdePackages; [
   #   plasma-browser-integration
   #   konsole
   # ];
-
   # Stuff now needed now that KDE is died
   services.power-profiles-daemon.enable = true;
   services.upower.enable = true;
-
   # QT stuff for Hyprland
   qt = {
     enable = true;
@@ -154,8 +160,6 @@
   # LACT
   services.lact.enable = true;
   hardware.amdgpu.overdrive.enable = true;
-
-  # I2C
   hardware.i2c = {
     enable = true;
     group = "i2c";
