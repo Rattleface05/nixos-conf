@@ -107,17 +107,13 @@
   # };
 
   # Enable the KDE Plasma Desktop Environment. Allegedely
-  services.displayManager.sddm = {
-    enable = true;
-    wayland.enable = true;
-    settings = {
-      Autologin = {
-        Session = "hyprland.desktop";
-        User = "dumi";
-      };
-      Theme = {
-        Current = "breeze";
-      };
+  services.displayManager = {
+    autoLogin = {
+      user = "dumi";
+      enable = true;
+    };
+    ly = {
+      enable = true;
     };
   };
   # services.displayManager = {
@@ -128,7 +124,7 @@
 
   # };
   # services.desktopManager.plasma6.enable = false;
-  # environment.plasma6.excludePackages = with pkgs.kdePackages; [
+  # environment.plasma6.excludePackages = ith pkgs.kdePackages; [
   #   plasma-browser-integration
   #   konsole
   # ];
