@@ -241,6 +241,9 @@
         ms-vscode.cpp-devtools
         ms-vscode.cpptools-themes
         slevesque.shader
+
+        # Nix Env
+        arrterian.nix-env-selector
       ]);
   };
 
