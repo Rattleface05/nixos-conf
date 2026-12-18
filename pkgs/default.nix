@@ -34,11 +34,6 @@
     kdePackages.spectacle
     kdePackages.kolourpaint
     kdePackages.plasma-systemmonitor
-    kdePackages.plasma-integration
-    kdePackages.kde-gtk-config
-    kdePackages.kded
-    kdePackages.breeze
-    kdePackages.breeze-gtk
     kdePackages.breeze-icons
     glib.bin
     noto-fonts
@@ -153,71 +148,6 @@
     # VPKMerge
     (pkgs.callPackage ./vpkmerge-gui.nix { })
   ];
-  # List of packages that don't fix the fucking GTK Apps-No Breeze Buttons-Problem
-  # ++ [
-  #   kdePackages.accounts-qt
-  #   kdePackages.akonadi
-  #   kdePackages.akonadi-calendar
-  #   kdePackages.akonadi-contacts
-  #   kdePackages.akonadi-import-wizard
-  #   kdePackages.akonadi-mime
-  #   kdePackages.akonadi-search
-  #   kdePackages.akonadiconsole
-  #   kdePackages.akregator
-  #   kdePackages.aurorae
-  #   kdePackages.calendarsupport
-  #   kdePackages.discover
-  #   kdePackages.dolphin-plugins
-  #   kdePackages.eventviews
-  #   kdePackages.grantleetheme
-  #   kdePackages.kaccounts-integration
-  #   kdePackages.kaddressbook
-  #   kdePackages.kcalendarcore
-  #   kdePackages.kdav
-  #   kdePackages.kde-cli-tools
-  #   kdePackages.kded
-  #   kdePackages.kdegraphics-thumbnailers
-  #   kdePackages.kdepim-runtime
-  #   kdePackages.kdeplasma-addons
-  #   kdePackages.kdesu
-  #   kdePackages.kdiagram
-  #   kdePackages.kholidays
-  #   kdePackages.kidentitymanagement
-  #   kdePackages.kimap
-  #   kdePackages.kldap
-  #   kdePackages.kmail
-  #   kdePackages.kmail-account-wizard
-  #   kdePackages.kmailtransport
-  #   kdePackages.kmbox
-  #   kdePackages.kmenuedit
-  #   kdePackages.kmime
-  #   kdePackages.knotifyconfig
-  #   kdePackages.kontact
-  #   kdePackages.kontactinterface
-  #   kdePackages.korganizer
-  #   kdePackages.kpimtextedit
-  #   kdePackages.ksmtp
-  #   kdePackages.ksvg
-  #   kdePackages.ktextaddons
-  #   kdePackages.ktexttemplate
-  #   kdePackages.ktnef
-  #   kdePackages.kwayland
-  #   kdePackages.libgravatar
-  #   kdePackages.libkdepim
-  #   kdePackages.libkgapi
-  #   kdePackages.libkleo
-  #   kdePackages.libksieve
-  #   kdePackages.mailcommon
-  #   kdePackages.mailimporter
-  #   kdePackages.messagelib
-  #   kdePackages.mimetreeparser
-  #   kdePackages.pimcommon
-  #   kdePackages.plasma-integration
-  #   kdePackages.plasma-workspace
-  #   kdePackages.plasma5support
-  #   kdePackages.qtvirtualkeyboard
-  #   kdePackages.syntax-highlighting
-  # ];
 
   nixpkgs.config.permittedInsecurePackages = [
     "ventoy-qt5-1.1.18"

@@ -116,18 +116,13 @@
     autoLogin = {
       user = "dumi";
       enable = true;
+
     };
+    defaultSession = "hyprland";
     ly = {
       enable = true;
     };
   };
-  # services.displayManager = {
-  #   autoLogin = {
-  #     enable = true;
-  #     user = "dumi";
-  #   };
-
-  # };
 
   # Stuff now needed now that KDE is kill
   services.power-profiles-daemon.enable = true;
@@ -138,11 +133,6 @@
     platformTheme = "kde";
     style = "breeze";
   };
-  environment.pathsToLink = [
-    "/share"
-    "/libexec"
-  ];
-  programs.dconf.enable = true;
 
   # Configure keymap in X11
   services.xserver.xkb = {
