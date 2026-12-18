@@ -106,7 +106,12 @@
   #   packages = [ ];
   # };
 
-  # Enable the KDE Plasma Desktop Environment. Allegedely
+  # Disable the KDE Plasma Desktop Environment. Allegedely
+  services.desktopManager.plasma6.enable = false;
+  environment.plasma6.excludePackages = with pkgs.kdePackages; [
+    plasma-browser-integration
+    konsole
+  ];
   services.displayManager = {
     autoLogin = {
       user = "dumi";
@@ -123,12 +128,8 @@
   #   };
 
   # };
-  # services.desktopManager.plasma6.enable = false;
-  # environment.plasma6.excludePackages = ith pkgs.kdePackages; [
-  #   plasma-browser-integration
-  #   konsole
-  # ];
-  # Stuff now needed now that KDE is died
+
+  # Stuff now needed now that KDE is kill
   services.power-profiles-daemon.enable = true;
   services.upower.enable = true;
   # QT stuff for Hyprland
@@ -137,6 +138,11 @@
     platformTheme = "kde";
     style = "breeze";
   };
+  environment.pathsToLink = [
+    "/share"
+    "/libexec"
+  ];
+  programs.dconf.enable = true;
 
   # Configure keymap in X11
   services.xserver.xkb = {

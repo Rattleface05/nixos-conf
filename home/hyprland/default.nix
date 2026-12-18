@@ -35,13 +35,19 @@
       name = "YAMIS";
     };
     gtk3 = {
+      enable = true;
       extraConfig = {
         gtk-application-prefer-dark-theme = true;
+        gtk-decoration-layout = "icon:minimize,maximize,close";
+        gtk-modules = "colorreload-gtk-module:window-decorations-gtk-module";
       };
     };
     gtk4 = {
+      enable = true;
       extraConfig = {
         gtk-application-prefer-dark-theme = true;
+        gtk-decoration-layout = "icon:minimize,maximize,close";
+        gtk-modules = "colorreload-gtk-module:window-decorations-gtk-module";
       };
     };
   };
