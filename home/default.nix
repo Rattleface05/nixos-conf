@@ -247,4 +247,6 @@
       ]);
   };
 
+  programs.btop.enable = true;
+  programs.ghostty.enable = true;
 }
