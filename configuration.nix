@@ -9,6 +9,12 @@
   config,
   ...
 }:
+let
+  activationScript = ''
+    # will be rebuilt automatically
+    rm -fv "''${XDG_CACHE_HOME:-$HOME/.cache}/ksycoca"*
+  '';
+in
 {
   imports = [
     # Include the results of the hardware scan.
@@ -333,6 +339,16 @@
   # accidentally delete configuration.nix.
   # system.copySystemConfiguration = true;
 
+  # Jeg de script luat din nixpkgs/nixos/modules/services/desktop-managers/plasma6.nix
+  # Nu pot sa iti garantez ce face
+  # FIXME: ugly hack. See #292632 for details.
+  system.userActivationScripts.rebuildSycoca = activationScript;
+  systemd.user.services.nixos-rebuild-sycoca = {
+    description = "Rebuild KDE system configuration cache";
+    wantedBy = [ "graphical-session-pre.target" ];
+    serviceConfig.Type = "oneshot";
+    script = activationScript;
+  };
   system.stateVersion = "26.05"; # Did you read the comment?
   # no i didn't i can't read sorry
 }

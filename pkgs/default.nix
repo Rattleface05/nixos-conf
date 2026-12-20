@@ -36,6 +36,7 @@
     kdePackages.plasma-systemmonitor
     kdePackages.breeze-icons
     kdePackages.xdg-desktop-portal-kde
+    kdePackages.kservice.out
     glib.bin
     noto-fonts
     #plasma-panel-colorizer
