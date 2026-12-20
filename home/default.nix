@@ -253,7 +253,12 @@
       ]);
   };
 
-  programs.btop.enable = true;
+  programs.btop = {
+    enable = true;
+    settings = {
+      update_ms = 400;
+    };
+  };
   programs.ghostty = {
     enable = true;
     settings = {
