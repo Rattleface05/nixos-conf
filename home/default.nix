@@ -1,11 +1,11 @@
 {
+  config,
   osConfig,
   lib,
   pkgs,
   inputs,
   ...
 }:
-
 {
   imports = [
     inputs.lazyvim.homeManagerModules.default
@@ -128,6 +128,12 @@
         };
 
       };
+      lazyvim = inputs.lazyvim.lib.lazyConfig {
+        plugin = "LazyVim/LazyVim";
+        opts = {
+          colorscheme = lib.generators.mkLuaInline "function() end";
+        };
+      };
     };
 
     # Additional packages (optional)
@@ -248,5 +254,12 @@
   };
 
   programs.btop.enable = true;
-  programs.ghostty.enable = true;
+  programs.ghostty = {
+    enable = true;
+    settings = {
+      background-opacity = 0.9;
+      background-blur = true;
+    };
+  };
+  programs.alacritty.enable = true;
 }

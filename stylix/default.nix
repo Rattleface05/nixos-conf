@@ -1,12 +1,39 @@
-{ ... }:
+{ lib, pkgs, ... }:
 {
   stylix = {
-    enable = false;
+    enable = true;
     image = ./wallpps/GEMALERT.png;
     polarity = "dark";
 
-    targets.grub.enable = false;
+    targets = {
+      grub.enable = false;
+      qt.platform = lib.mkForce "qtct";
+    };
 
-    targets.fontconfig.enable = false;
+    cursor = {
+      name = "breeze";
+      package = pkgs.kdePackages.breeze;
+      size = 24;
+    };
+
+    fonts = {
+      monospace = {
+        name = "JetBrainsMono Nerd Font";
+        package = pkgs.nerd-fonts.jetbrains-mono;
+      };
+
+      sansSerif = {
+        name = "Noto Sans";
+        package = pkgs.noto-fonts;
+      };
+      serif = {
+        name = "Noto Serif";
+        package = pkgs.noto-fonts;
+      };
+
+      sizes.applications = 10;
+      sizes.terminal = 12;
+    };
+
   };
 }

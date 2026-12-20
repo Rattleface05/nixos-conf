@@ -40,6 +40,15 @@
     noto-fonts
     #plasma-panel-colorizer
 
+    # File preview packages
+    kdePackages.ffmpegthumbs
+    icoutils
+    kdePackages.kdegraphics-thumbnailers
+    kdePackages.kimageformats
+    libappimage
+    kdePackages.qtimageformats
+    taglib
+
     gcc
     ventoy-full-qt
     valgrind

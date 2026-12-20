@@ -128,11 +128,13 @@
   services.power-profiles-daemon.enable = true;
   services.upower.enable = true;
   # QT stuff for Hyprland
-  qt = {
-    enable = true;
-    platformTheme = "kde";
-    style = "breeze";
-  };
+  # qt = {
+  #   enable = true;
+  #   platformTheme = "kde";
+  #   style = "breeze";
+  # };
+  environment.etc."xdg/menus/applications.menu".source =
+    "${pkgs.kdePackages.plasma-workspace}/etc/xdg/menus/plasma-applications.menu";
 
   # Configure keymap in X11
   services.xserver.xkb = {

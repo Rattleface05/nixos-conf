@@ -26,10 +26,10 @@
     enable = true;
     colorScheme = "dark";
 
-    theme = {
-      name = "Breeze-Dark";
-      package = pkgs.kdePackages.breeze-gtk;
-    };
+    # theme = {
+    #   name = "Breeze-Dark";
+    #   package = pkgs.kdePackages.breeze-gtk;
+    # };
 
     iconTheme = {
       name = "YAMIS";
@@ -57,5 +57,13 @@
   programs.noctalia = {
     enable = true;
     settings = ./noctalia/settings.toml;
+  };
+
+  stylix = {
+    targets = {
+      noctalia.enable = false;
+      hyprland.enable = false;
+      firefox.colorTheme.enable = true;
+    };
   };
 }
