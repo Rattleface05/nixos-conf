@@ -14,7 +14,9 @@
     # make sure to also set the portal package, so that they are in sync
     portalPackage = null;
 
-    plugins = [ ];
+    plugins = [
+      # TODO: JustinBacher/hyprimate
+    ];
     xwayland.enable = true;
 
     configType = "lua";
