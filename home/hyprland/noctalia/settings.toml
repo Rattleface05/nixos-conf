@@ -9,7 +9,7 @@ background_opacity = 0.3299999926239252
 layer = "auto"
 margin_ends = 4
 scale = 1.250000011175871
-thickness = 40
+thickness = 32
 
 [brightness]
 enable_ddcutil = true
