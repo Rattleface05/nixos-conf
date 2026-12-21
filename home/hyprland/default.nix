@@ -58,12 +58,19 @@
   imports = [ inputs.noctalia.homeModules.default ];
   programs.noctalia = {
     enable = true;
-    settings = ./noctalia/settings.toml;
+    settings = fromTOML (builtins.readFile ./noctalia/settings.toml) // {
+      theme.source = lib.mkForce "custom";
+    };
   };
 
   stylix = {
     targets = {
-      noctalia.enable = false;
+      noctalia = {
+        enable = true;
+        fonts.enable = false;
+        opacity.enable = false;
+        polarity.enable = false;
+      };
       hyprland.enable = false;
       firefox.colorTheme.enable = true;
     };

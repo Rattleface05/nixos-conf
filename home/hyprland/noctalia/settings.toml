@@ -117,22 +117,14 @@ telemetry_enabled = true
 
     [shell.screenshot]
     annotate = true
+    save_to_file = false
 
 [theme]
 builtin = "Noctalia"
 community_palette = "ADW"
 mode = "dark"
-source = "builtin"
-wallpaper_scheme = "m3-content"
-
-[wallpaper.default]
-path = "/home/dumi/Pictures/Wallpapers/gentoo-abducted-1680x1050.png"
-
-[wallpaper.last]
-path = "/home/dumi/Pictures/Wallpapers/gentoo-abducted-1680x1050.png"
-
-[wallpaper.monitors.HDMI-A-1]
-path = "/home/dumi/Pictures/Wallpapers/gentoo-abducted-1680x1050.png"
+source = "wallpaper"
+wallpaper_scheme = "m3-tonal-spot"
 
 [widget.brightness]
 enabled = false
