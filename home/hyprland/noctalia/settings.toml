@@ -43,6 +43,9 @@ widget_order = []
 [location]
 auto_locate = true
 
+[lockscreen]
+transition = [ "crt" ]
+
 [lockscreen_widgets]
 enabled = false
 schema_version = 2
