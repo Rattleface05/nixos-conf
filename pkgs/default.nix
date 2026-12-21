@@ -24,6 +24,12 @@
     kdePackages.sddm-kcm
     kdePackages.filelight
     kdePackages.dolphin
+    kdePackages.dolphin-plugins
+    kdePackages.kio
+    kdePackages.kio-extras
+    kdePackages.kio-admin
+    udisks
+    kdePackages.solid
     kdePackages.okular
     kdePackages.kalk
     kdePackages.kcalc
@@ -31,6 +37,7 @@
     kdePackages.elisa
     kdePackages.drkonqi
     kdePackages.gwenview
+    kdePackages.kdenlive
     kdePackages.spectacle
     kdePackages.kolourpaint
     kdePackages.plasma-systemmonitor
@@ -92,6 +99,7 @@
     qbittorrent-enhanced
     haguichi
     logmein-hamachi
+    losslesscut
 
     # Fuck this shit
     # gpu-screen-recorder-ui
