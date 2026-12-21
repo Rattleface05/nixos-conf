@@ -11,7 +11,7 @@
     };
 
     cursor = {
-      name = "breeze";
+      name = "Breeze_Light";
       package = pkgs.kdePackages.breeze;
       size = 24;
     };
