@@ -7,7 +7,7 @@ spectrum_frame_rate = 100
 [bar.default]
 background_opacity = 0.3299999926239252
 layer = "auto"
-margin_ends = 5
+margin_ends = 4
 scale = 1.250000011175871
 thickness = 40
 
@@ -122,8 +122,9 @@ telemetry_enabled = true
 [theme]
 builtin = "Noctalia"
 community_palette = "ADW"
+custom_palette = "stylix"
 mode = "dark"
-source = "wallpaper"
+source = "custom"
 wallpaper_scheme = "m3-tonal-spot"
 
 [widget.brightness]

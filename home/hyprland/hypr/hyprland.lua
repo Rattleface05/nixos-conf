@@ -124,10 +124,10 @@ hl.env("GDK_WAYLAND_DISABLE", "ext_background_effect_manager_v1")
 -- Refer to https://wiki.hypr.land/configuring/core/config-options/
 hl.config({
 	general = {
-		gaps_in = 5,
-		gaps_out = 10,
+		gaps_in = 3,
+		gaps_out = 7,
 
-		border_size = 0,
+		border_size = 2,
 
 		-- col = {
 		-- active_border = { colors = { "rgba(33ccffee)", "rgba(00ff99ee)" }, angle = 45 },

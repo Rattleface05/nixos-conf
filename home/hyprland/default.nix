@@ -1,5 +1,6 @@
 {
   inputs,
+  config,
   pkgs,
   lib,
   ...
@@ -20,6 +21,11 @@
     xwayland.enable = true;
 
     configType = "lua";
+    settings.config = {
+      general."col.inactive_border" = lib.mkForce "rgb(${config.lib.stylix.colors.base00})";
+      group."col.border_inactive" = lib.mkForce "rgb(${config.lib.stylix.colors.base00})";
+    };
+
     extraConfig = builtins.readFile ./hypr/hyprland.lua;
   };
 
@@ -71,8 +77,10 @@
         opacity.enable = false;
         polarity.enable = false;
       };
-      hyprland.enable = false;
-      firefox.colorTheme.enable = true;
+      hyprland.enable = true;
+      firefox = {
+        enable = true;
+      };
     };
   };
 }
