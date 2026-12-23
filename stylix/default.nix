@@ -7,13 +7,18 @@
 
     targets = {
       grub.enable = false;
-      qt.platform = lib.mkForce "qtct";
     };
 
     cursor = {
       name = "Breeze_Light";
       package = pkgs.kdePackages.breeze;
       size = 24;
+    };
+
+    icons = {
+      enable = true;
+      dark = "YAMIS";
+      light = "YAMIS";
     };
 
     fonts = {

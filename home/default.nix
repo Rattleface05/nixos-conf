@@ -47,12 +47,12 @@
 
         git.enable = true;
 
-        # haskell.enable = true;
-        # docker = {
-        #   enable = true;
-        #   installDependencies = true;
-        #   installRuntimeDependencies = false;
-        # };
+        haskell.enable = true;
+        docker = {
+          enable = true;
+          installDependencies = true;
+          installRuntimeDependencies = false;
+        };
       };
 
       coding = {
