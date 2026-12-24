@@ -17,6 +17,7 @@
 
     plugins = [
       # TODO: JustinBacher/hyprimate
+      # when he fixes his fucking code
     ];
     xwayland.enable = true;
 
