@@ -1,7 +1,7 @@
 config_version = 20
 
 [audio]
-sound_volume = 0.7599999830126762
+sound_volume = 0.7099999841302633
 spectrum_frame_rate = 100
 
 [bar.default]
@@ -114,9 +114,13 @@ widget_order = [ "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@FALLBACK
         show_unlock_hint = true
         show_weather = true
 
+[osd.kinds]
+media = false
+privacy = false
+
 [shell]
 polkit_agent = true
-telemetry_enabled = true
+telemetry_enabled = false
 
     [shell.panel]
     open_near_click_session = true

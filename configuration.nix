@@ -312,11 +312,11 @@ in
     nixPath = [ "nixpkgs=${inputs.nixpkgs}" ];
   };
 
-  nixpkgs.config = {
-    problems.handlers = {
-      "gtk+".broken = "warn"; # or "ignore"
-    };
-  };
+  # nixpkgs.config = {
+  #   problems.handlers = {
+  #     "gtk+".broken = "warn"; # or "ignore"
+  #   };
+  # };
 
   # Enable nixos-enter
   system.tools.nixos-enter.enable = true;
