@@ -170,6 +170,7 @@
 
   nixpkgs.config.permittedInsecurePackages = [
     "ventoy-qt5-1.1.18"
+    "pnpm-11.27.0"
   ];
 
 }
