@@ -40,7 +40,8 @@
     kdePackages.kdenlive
     kdePackages.spectacle
     kdePackages.kolourpaint
-    kdePackages.plasma-systemmonitor
+    # It's broken in hyprland for some reason??????
+    # kdePackages.plasma-systemmonitor
     kdePackages.breeze-icons
     kdePackages.xdg-desktop-portal-kde
     kdePackages.kservice.out
