@@ -152,7 +152,7 @@
 
       # C/C++ & CMake
       llvmPackages.clang-tools
-      cmake-language-server
+      # cmake-language-server
 
       # Haskell
       haskell-language-server

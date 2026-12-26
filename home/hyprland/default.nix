@@ -65,9 +65,30 @@
   imports = [ inputs.noctalia.homeModules.default ];
   programs.noctalia = {
     enable = true;
-    settings = fromTOML (builtins.readFile ./noctalia/settings.toml) // {
-      theme.source = lib.mkForce "custom";
-    };
+    settings =
+      fromTOML (builtins.readFile ./noctalia/settings.toml)
+      // {
+        theme.source = lib.mkForce "custom";
+      }
+      // {
+        plugins = {
+          enabled = [ "omerfuyar/media-downloader" ];
+          source = [
+            {
+              name = "community";
+              kind = "path";
+              location = "${inputs.noctalia-community-plugins}";
+              enabled = true;
+            }
+          ];
+        };
+
+        plugin_settings = {
+          "omerfuyar/media-downloader" = {
+            panel_open_near_click = false;
+          };
+        };
+      };
   };
 
   stylix = {

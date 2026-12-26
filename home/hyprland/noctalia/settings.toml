@@ -10,6 +10,20 @@ layer = "auto"
 margin_ends = 4
 scale = 1.250000011175871
 thickness = 32
+end = [
+    "media",
+    "tray",
+    "notifications",
+    "clipboard",
+    "widget",
+    "network",
+    "bluetooth",
+    "volume",
+    "brightness",
+    "battery",
+    "control-center",
+    "session"
+]
 
 [brightness]
 enable_ddcutil = true
@@ -187,3 +201,6 @@ enabled = false
 
 [widget.tray]
 hidden = [ "gpu-screen-recorder-ui" ]
+
+[widget.widget]
+type = "omerfuyar/media-downloader:widget"

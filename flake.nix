@@ -33,6 +33,10 @@
       url = "github:noctalia-dev/noctalia/v5.8.0";
       # inputs.nixpkgs.follows = "nixpkgs";
     };
+    noctalia-community-plugins = {
+      url = "github:noctalia-dev/community-plugins";
+      flake = false;
+    };
 
     lazyvim = {
       url = "github:pfassina/lazyvim-nix";
@@ -76,6 +80,7 @@
       stylix,
       hyprland,
       noctalia,
+      noctalia-community-plugins,
       lazyvim,
       aagl,
       twintail,
