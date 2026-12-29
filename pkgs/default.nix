@@ -97,6 +97,7 @@
     audacity
     microcode-amd
     (pkgs.bottles.override { removeWarningPopup = true; })
+    epic-games-launcher
     qbittorrent-enhanced
     haguichi
     logmein-hamachi

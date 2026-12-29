@@ -29,6 +29,11 @@
       url = "github:hyprwm/Hyprland/v0.57.2";
       # inputs.nixpkgs.follows = "nixpkgs";
     };
+    Hyprspace = {
+      url = "github:KZDKM/Hyprspace/8345bf6f623d486ca3f87f416ccf1412416eef08";
+
+      inputs.hyprland.follows = "hyprland";
+    };
     noctalia = {
       url = "github:noctalia-dev/noctalia/v5.8.0";
       # inputs.nixpkgs.follows = "nixpkgs";

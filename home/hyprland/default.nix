@@ -18,6 +18,7 @@
     plugins = [
       # TODO: JustinBacher/hyprimate
       # when he fixes his fucking code
+      inputs.Hyprspace.packages.${pkgs.stdenv.hostPlatform.system}.Hyprspace
     ];
     xwayland.enable = true;
 

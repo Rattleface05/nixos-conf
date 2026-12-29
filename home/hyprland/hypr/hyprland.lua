@@ -496,3 +496,25 @@ hl.window_rule({
 	move = "20 monitor_h-120",
 	float = true,
 })
+
+-----------------
+---- PLUGINS ----
+-----------------
+-- Hyprspace
+hl.config({
+	plugin = {
+		overview = {
+			panelColor = "#1e1e2e",
+			panelBorderColor = "#cba6f7",
+			workspaceActiveBackground = "rgba(49, 50, 68, 0.8)",
+			workspaceActiveBorder = "rgb(203, 166, 247)",
+			onBottom = false,
+			autoDrag = true,
+			-- Add other overview settings here
+		},
+	},
+})
+
+hl.bind("SUPER + TAB", function()
+	hl.plugin.overview.toggle()
+end, { description = "Toggle Hyprspace overview" })

@@ -342,6 +342,22 @@ in
   # accidentally delete configuration.nix.
   # system.copySystemConfiguration = true;
 
+  # A very dumb experiment
+  # nix.settings.system-features = lib.mkForce [
+  #   "gccarch-x86-64-v3"
+  #   "gccarch-znver3"
+  #   "benchmark"
+  #   "big-parallel"
+  #   "kvm"
+  #   "nixos-test"
+  # ];
+
+  # nixpkgs.hostPlatform = {
+  #   system = "x86_64-linux";
+  #   gcc.arch = "znver3";
+  #   gcc.tune = "znver3";
+  # };
+
   # Jeg de script luat din nixpkgs/nixos/modules/services/desktop-managers/plasma6.nix
   # Nu pot sa iti garantez ce face
   # FIXME: ugly hack. See #292632 for details.
