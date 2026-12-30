@@ -15,6 +15,7 @@
     git
     github-cli
     lazygit
+    codeblocksFull
     rustc
     cargo
     vscode

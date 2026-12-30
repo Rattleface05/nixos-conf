@@ -248,12 +248,6 @@ in
     vimAlias = true;
   };
 
-  # Nix Helper
-  programs.nh = {
-    flake = "/home/dumi/nixos-conf";
-    enable = true;
-  };
-
   # Hyprland
   programs.hyprland = {
     enable = true;
@@ -317,6 +311,25 @@ in
   #     "gtk+".broken = "warn"; # or "ignore"
   #   };
   # };
+
+  # Nix Helper
+  programs.nh = {
+    flake = "/home/dumi/nixos-conf";
+    enable = true;
+  };
+
+  nixpkgs.overlays = [
+    (final: prev: {
+      inherit (prev.lixPackageSets.lastest)
+        nixpkgs-review
+        nix-eval-jobs
+        nix-fast-build
+        colmena
+        ;
+    })
+  ];
+
+  nix.package = pkgs.lixPackageSets.latest.lix;
 
   # Enable nixos-enter
   system.tools.nixos-enter.enable = true;
